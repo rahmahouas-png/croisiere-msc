@@ -1,0 +1,11 @@
+port_id,name,country,lat,lon,max_depth_m,max_length_m
+MRS,Marseille,France,43.30,5.37,,
+SVN,Savona,Italy,44.31,8.49,,
+NAP,Naples,Italy,40.84,14.26,,
+PMO,Palermo,Italy,38.12,13.37,,
+GLT,La Goulette,Tunisia,36.82,10.30,,
+TNG,Tangier,Morocco,35.79,-5.80,,
+AGP,Malaga,Spain,36.71,-4.42,,
+ALC,Alicante,Spain,38.34,-0.48,,
+VLC,Valencia,Spain,39.45,-0.32,,
+BCN,Barcelona,Spain,41.35,2.17,,

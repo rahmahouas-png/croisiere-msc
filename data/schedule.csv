@@ -1,0 +1,11 @@
+leg_id,arrivee_min,arrivee_max,escale_min_h,depart_max,source
+L01,J2 07:00,J2 09:00,8,J2 18:00,hypothèse
+L02,J3 12:00,J3 14:00,6,J3 20:00,hypothèse
+L03,J4 07:00,J4 09:00,8,J4 18:00,hypothèse
+L04,J5 07:00,J5 09:00,8,J5 18:00,hypothèse
+L05,J7 07:00,J7 12:00,6,J7 23:30,hypothèse
+L06,J8 07:00,J8 09:00,8,J8 18:00,hypothèse
+L07,J9 08:00,J9 10:00,8,J9 23:30,hypothèse
+L08,J10 07:00,J10 09:00,8,J10 18:00,hypothèse
+L09,J11 07:00,J11 09:00,8,J11 19:00,hypothèse
+L10,J12 07:00,J12 09:00,0,J12 09:00,hypothèse

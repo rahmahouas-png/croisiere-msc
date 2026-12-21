@@ -1,0 +1,11 @@
+leg_id,order,from_port,to_port,distance_nm,source
+L01,1,MRS,SVN,160,estimé
+L02,2,SVN,NAP,340,estimé
+L03,3,NAP,PMO,170,estimé
+L04,4,PMO,GLT,170,estimé
+L05,5,GLT,TNG,825,estimé
+L06,6,TNG,AGP,95,estimé
+L07,7,AGP,ALC,240,estimé
+L08,8,ALC,VLC,95,estimé
+L09,9,VLC,BCN,165,estimé
+L10,10,BCN,MRS,185,estimé

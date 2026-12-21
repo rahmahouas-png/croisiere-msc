@@ -1,0 +1,3 @@
+reg_id,name,type,max_speed_kn,max_sulphur_pct,zones,ports,source
+REG1,Zone ECA SOx Méditerranée (MARPOL Annexe VI),émissions,,0.10,Z1;Z2;Z3;Z4;Z5;Z6;Z7,MRS;SVN;NAP;PMO;GLT;TNG;AGP;ALC;VLC;BCN,OMI (en vigueur depuis le 1er mai 2025)
+REG2,Soufre à quai dans les ports de l'UE (directive 2016/802),émissions,,0.10,,MRS;SVN;NAP;PMO;AGP;ALC;VLC;BCN,Directive (UE) 2016/802 art. 7

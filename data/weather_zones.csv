@@ -1,0 +1,8 @@
+zone_id,name,avg_wave_m,avg_wind_kn,legs,source
+Z1,Golfe du Lion,1.3,15,L01;L10,estimé
+Z2,Mer Ligure,0.9,10,L01;L02,estimé
+Z3,Mer Tyrrhénienne,1.0,11,L02;L03;L04,estimé
+Z4,Canal de Sicile,1.2,13,L04;L05,estimé
+Z5,Bassin algérien,1.4,13,L05;L07,estimé
+Z6,Alboran et détroit de Gibraltar,1.2,15,L05;L06;L07,estimé
+Z7,Mer des Baléares,1.1,12,L08;L09;L10,estimé
